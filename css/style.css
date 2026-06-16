@@ -1,0 +1,22 @@
+body a{
+    text-decoration: none;
+}
+.hoje {
+    color: darkred;
+}
+.Amanhã {
+    color: darkblue;
+}
+h2 a {
+    color: seagreen;
+}
+h1 {
+    color: rgb(132, 134, 247);
+}
+
+p{
+    font-size: 20px;
+}
+body{
+    font-family: Arial;
+}
